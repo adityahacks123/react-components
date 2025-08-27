@@ -1,70 +1,150 @@
-# Getting Started with Create React App
+# React Components Library
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern React components library featuring a comprehensive InputField component with advanced features and beautiful UI.
 
-## Available Scripts
+## 🚀 Live Demo
 
-In the project directory, you can run:
+**[View Live Demo](https://react-components-adityahacks123.vercel.app)**
 
-### `npm start`
+## ✨ Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### InputField Component
+- **Text input** with label, placeholder, helper text, error message
+- **States**: disabled, invalid, loading
+- **Variants**: filled, outlined, ghost
+- **Sizes**: small, medium, large
+- **Optional features**: clear button, password toggle
+- **Theme support**: light & dark mode
+- **Responsive design** with modern styling
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Tech Stack
 
-### `npm test`
+- **React 18** - Latest React features
+- **Styled Components** - CSS-in-JS styling
+- **Lucide React** - Beautiful icons
+- **Create React App** - Modern build setup
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📦 Installation
 
-### `npm run build`
+```bash
+# Clone the repository
+git clone https://github.com/adityahacks123/react-components.git
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# Navigate to project directory
+cd react-components
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Install dependencies
+npm install
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# Start development server
+npm start
+```
 
-### `npm run eject`
+## 🎯 Usage
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```javascript
+import InputField from './components/InputField';
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+// Basic usage
+<InputField 
+  placeholder="Enter your name"
+  onChange={(e) => console.log(e.target.value)}
+/>
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+// Advanced usage with all features
+<InputField
+  label="Email Address"
+  placeholder="Enter your email"
+  helperText="We'll never share your email"
+  type="email"
+  variant="filled"
+  size="large"
+  theme="dark"
+  showClearButton={true}
+  showPasswordToggle={true}
+  onChange={handleChange}
+/>
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🎨 Component Props
 
-## Learn More
+| Prop | Type | Default | Description |
+|------|------|---------|-------------|
+| `label` | string | - | Input label text |
+| `placeholder` | string | - | Placeholder text |
+| `helperText` | string | - | Helper text below input |
+| `errorMessage` | string | - | Error message to display |
+| `disabled` | boolean | false | Disable the input |
+| `invalid` | boolean | false | Show error styling |
+| `loading` | boolean | false | Show loading spinner |
+| `variant` | 'outlined' \| 'filled' \| 'ghost' | 'outlined' | Input style variant |
+| `size` | 'small' \| 'medium' \| 'large' | 'medium' | Input size |
+| `theme` | 'light' \| 'dark' | 'light' | Color theme |
+| `type` | string | 'text' | Input type |
+| `showClearButton` | boolean | false | Show clear button |
+| `showPasswordToggle` | boolean | false | Show password toggle |
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🌟 Features Showcase
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Input Variants
+- **Outlined**: Clean border style
+- **Filled**: Background filled style  
+- **Ghost**: Minimal underline style
 
-### Code Splitting
+### Input States
+- **Normal**: Default state
+- **Disabled**: Non-interactive
+- **Invalid**: Error styling
+- **Loading**: Spinner animation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Input Sizes
+- **Small**: Compact input
+- **Medium**: Default size
+- **Large**: Larger input
 
-### Analyzing the Bundle Size
+### Theme Support
+- **Light Theme**: Clean, bright interface
+- **Dark Theme**: Modern dark interface
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🚀 Deployment
 
-### Making a Progressive Web App
+This project is deployed on Vercel. To deploy your own version:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+# Install Vercel CLI
+npm install -g vercel
 
-### Advanced Configuration
+# Deploy to Vercel
+vercel
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+# Or deploy to production
+vercel --prod
+```
 
-### Deployment
+## 📱 Responsive Design
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+The components are fully responsive and work great on:
+- Desktop computers
+- Tablets
+- Mobile phones
 
-### `npm run build` fails to minify
+## 🤝 Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 👨‍💻 Author
+
+**Aditya Singh**
+- GitHub: [@adityahacks123](https://github.com/adityahacks123)
+
+---
+
+⭐ **Star this repository if you found it helpful!**
